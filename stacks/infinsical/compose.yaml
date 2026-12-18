@@ -9,7 +9,7 @@ services:
         condition: service_healthy
       redis:
         condition: service_started
-    image: infisical/infisical:latest@sha256:5d6342838a2ffecc433d6c78c86ea7ca62ff0dab8d2fa26333bceee7ddaa5ad6 # PIN THIS TO A SPECIFIC TAG: Nah laze
+    image: infisical/infisical:latest@sha256:f734ecff139662a9fe37af530706fda2cbef8510ddd35a360ef427a71385542a # PIN THIS TO A SPECIFIC TAG: Nah laze
     pull_policy: always
     env_file: .env
     ports:
