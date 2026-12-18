@@ -69,7 +69,7 @@ services:
       - internal_net
 
   rag_api:
-    image: ghcr.io/danny-avila/librechat-rag-api-dev-lite:latest@sha256:a62ce2221b43a9bb57fa6cb733e7047c80132960272c33d5704028f3071a1251
+    image: ghcr.io/danny-avila/librechat-rag-api-dev-lite:latest@sha256:c9d23bc3ae380676d6c502e4a8357b55b6fb10f17d580c165084982e68f5d040
     mem_limit: 512m
     environment:
       - DB_HOST=vectordb
