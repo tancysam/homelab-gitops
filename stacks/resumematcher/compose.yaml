@@ -5,7 +5,7 @@ services:
         restart: unless-stopped
         volumes:
             - resume-data:/app/backend/data
-        image: srbhr/resume-matcher:latest
+        image: srbhr/resume-matcher:latest@sha256:c07e73964316240c9e05c87fe83a212ac40d069b04df67b64d6ea76645e3fdc3
         environment:
             - FRONTEND_BASE_URL=https://resumematcher.local.nimaguoshi.me
         networks:
